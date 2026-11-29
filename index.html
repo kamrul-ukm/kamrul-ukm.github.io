@@ -496,6 +496,14 @@ footer{margin-top:60px}
 .gps-tile.gps-hero small{color:rgba(255,255,255,.85)}
 @media (max-width:960px){.gps-tiles{grid-template-columns:repeat(3,1fr)}.gps-hero{grid-column:span 3}}
 @media (max-width:640px){.gps-head{flex-wrap:wrap}.gps-go{margin-left:0}.gps-tiles{grid-template-columns:1fr 1fr}.gps-hero{grid-column:span 2}}
+
+/* featured real photo in gallery */
+.gallery-grid{grid-auto-flow:dense}
+.gallery-item.feature{grid-column:span 2;grid-row:span 2}
+.gallery-item.feature img{filter:none}
+.gallery-item.feature .gallery-caption{font-size:1rem;line-height:1.4;max-width:90%}
+.gallery-kicker{display:block;font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#bae6fd;margin-bottom:4px}
+@media (max-width:640px){.gallery-item.feature{grid-column:span 2;grid-row:span 2}}
 </style>
 </head>
 <body><div aria-hidden="true" class="aurora"><i></i><i></i><i></i></div><div aria-hidden="true" class="gridlines"></div><div aria-hidden="true" class="grain"></div><div aria-hidden="true" id="cursorGlow"></div><div aria-hidden="true" id="progress"></div>
@@ -1259,6 +1267,10 @@ footer{margin-top:60px}
 </div>
 </div>
 <div class="gallery-grid">
+<div class="gallery-item feature reveal" data-caption="Workshop: Writing High-Quality Manuscripts for IEEE Transactions &amp; Understanding Integrity, Ethics and Compliance with IEEE Standards · FTSM, UKM">
+<img alt="Group photo of participants with Dr. Mohammad Kamrul Hasan at the FTSM, UKM workshop on preparing high-quality manuscripts for IEEE Transactions" loading="lazy" src="images/gallery/ieee-manuscript-workshop.webp" srcset="images/gallery/ieee-manuscript-workshop-sm.webp 900w, images/gallery/ieee-manuscript-workshop.webp 1800w" sizes="(max-width:640px) 100vw, 50vw"/>
+<div class="gallery-overlay"><div class="gallery-caption"><span class="gallery-kicker">Workshop · FTSM, UKM</span>Writing High-Quality Manuscripts for IEEE Transactions &amp; Understanding Integrity, Ethics and Compliance with IEEE Standards</div></div>
+</div>
 <div class="gallery-item tall reveal" data-caption="Network &amp; Communication Technology Lab, UKM">
 <img alt="Network and Communication Technology Lab" loading="lazy" src="https://picsum.photos/seed/ukm-lab-network/600/900"/>
 <div class="gallery-overlay"><div class="gallery-caption">Network &amp; Communication Technology Lab, UKM</div></div>
