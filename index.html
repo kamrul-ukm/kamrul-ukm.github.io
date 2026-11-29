@@ -1,18 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Assoc. Prof. Dr. Mohammad Kamrul Hasan — Top 2% Scientist Worldwide. Cybersecurity & AI Researcher at UKM Malaysia." />
-  <meta property="og:title" content="Dr. Mohammad Kamrul Hasan | Cybersecurity & AI Researcher" />
-  <meta property="og:description" content="Top 2% Scientist (Stanford/Elsevier 2021–2026). 186 Q1 &amp; Q2 publications in cybersecurity, AI, smart grids, and 5G/6G networks." />
-  <title>Dr. Mohammad Kamrul Hasan | Cybersecurity & AI Researcher</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
-  <meta name="theme-color" content="#f5f9ff" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' font-style='italic' fill='%23faf9f6' text-anchor='middle'%3EKH%3C/text%3E%3C/svg%3E" />
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Assoc. Prof. Dr. Mohammad Kamrul Hasan — Top 2% Scientist Worldwide. Cybersecurity &amp; AI Researcher at UKM Malaysia." name="description"/>
+<meta content="Dr. Mohammad Kamrul Hasan | Cybersecurity &amp; AI Researcher" property="og:title"/>
+<meta content="Top 2% Scientist (Stanford/Elsevier 2021–2026). 186 Q1 &amp; Q2 publications in cybersecurity, AI, smart grids, and 5G/6G networks." property="og:description"/>
+<title>Dr. Mohammad Kamrul Hasan | Cybersecurity &amp; AI Researcher</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;display=swap" rel="stylesheet"/>
+<meta content="#f5f9ff" name="theme-color"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' font-style='italic' fill='%23faf9f6' text-anchor='middle'%3EKH%3C/text%3E%3C/svg%3E" rel="icon"/>
+<style>
 :root{
   --bg:#f5f9ff; --bg2:#eaf3ff; --ink:#0d1b34; --muted:#4a5a78; --dim:#7586a5;
   --glass:rgba(255,255,255,.7); --glass2:rgba(255,255,255,.85); --line:rgba(37,99,235,.13); --line2:rgba(37,99,235,.24);
@@ -390,6 +391,92 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 .btn-primary::after,.form-submit::after,.nav-cta::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent)}
 .stat-num{font-size:clamp(1.2rem,1.75vw,1.65rem);letter-spacing:-.01em}
 
+
+/* ===== Design upgrade layer ===== */
+/* Alternating full-width bands for rhythm */
+section.band{background:linear-gradient(180deg,rgba(255,255,255,.78),rgba(240,247,255,.72));border-top:1px solid rgba(37,99,235,.08);border-bottom:1px solid rgba(37,99,235,.08);padding-bottom:100px;margin-top:40px}
+section.band + section.band{margin-top:0}
+section{padding-bottom:60px}
+
+/* Research icons */
+.research-head{display:flex;align-items:center;justify-content:space-between}
+.research-icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:var(--grad);box-shadow:0 12px 26px -10px rgba(37,99,235,.6),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.research-icon svg{width:28px;height:28px;stroke:#fff}
+.research-card:hover .research-icon{transform:rotate(-6deg) scale(1.08)}
+.research-card .research-index{font-size:1.6rem;opacity:.35}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.news-card{position:relative;padding:24px 24px 22px;display:flex;flex-direction:column;gap:12px;background:linear-gradient(160deg,#fff,rgba(239,246,255,.75));border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;isolation:isolate}
+.news-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.news-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.news-date{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--ink)}
+.news-tag{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;color:var(--gold2);background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.18)}
+.news-card p{color:#3b4a66;font-size:.94rem}
+.news-card em{color:var(--ink)}
+.news-link{margin-top:auto;font-weight:700;font-size:.86rem;color:var(--gold);text-decoration:none}
+.news-link:hover{text-decoration:underline}
+
+/* Collaborators */
+.partner-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.partner{position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:linear-gradient(160deg,#fff,rgba(239,246,255,.7));border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;isolation:isolate}
+.partner-mono{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.05rem;color:#fff;background:var(--grad2);box-shadow:0 8px 18px -8px rgba(37,99,235,.6)}
+.partner-name{font-weight:700;line-height:1.3}
+.partner-kind{font-size:.74rem;color:var(--dim);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+
+/* CTA banner */
+.cta-wrap{padding:40px 0 20px}
+.cta{position:relative;overflow:hidden;display:grid;grid-template-columns:1.6fr 1fr;gap:30px;align-items:center;padding:46px 48px;border-radius:28px;color:#fff;background:linear-gradient(120deg,#0b3ea8 0%,#1d6fe0 45%,#38bdf8 100%);box-shadow:0 30px 70px -30px rgba(29,78,216,.7)}
+.cta::before{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
+.cta::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.cta>*{position:relative;z-index:1}
+.cta-kicker{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;margin:10px 0 12px}
+.cta p{opacity:.92;max-width:620px}
+.cta-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.cta .btn-primary{background:#fff;color:#0b3ea8;box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
+.cta .btn-glass{color:#fff;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45)}
+.cta .btn-glass:hover{background:rgba(255,255,255,.24)}
+
+/* Navigation "More" menu */
+.nav-more{position:relative}
+.nav-more-btn{font:inherit;font-size:.86rem;font-weight:500;color:var(--muted);background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:4px;padding:8px 13px;border-radius:999px;transition:.25s}
+.nav-more-btn:hover,.nav-more.open .nav-more-btn{color:var(--ink);background:rgba(37,99,235,.06)}
+.nav-more.open .nav-more-btn svg{transform:rotate(180deg)}
+.nav-more-btn svg{transition:transform .25s}
+.nav-sub{list-style:none;position:absolute;top:calc(100% + 12px);right:0;min-width:220px;padding:8px;border-radius:16px;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 24px 50px -20px rgba(30,64,175,.4);opacity:0;pointer-events:none;transform:translateY(-6px);transition:.25s}
+.nav-more.open .nav-sub{opacity:1;pointer-events:auto;transform:none}
+.nav-sub a{display:block;padding:9px 14px;border-radius:10px;font-size:.88rem}
+
+/* Footer */
+footer{margin-top:60px}
+.footer-grid{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:46px 0 26px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;border-bottom:1px solid var(--line)}
+.footer-name{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-bottom:8px}
+.footer-brand p{color:var(--muted);font-size:.9rem;margin-bottom:10px}
+.footer-mail{color:var(--gold);font-weight:700;text-decoration:none}
+.footer-h{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.footer-grid ul{list-style:none;display:flex;flex-direction:column;gap:6px}
+.footer-grid ul a{color:var(--muted);text-decoration:none;font-size:.9rem}
+.footer-grid ul a:hover{color:var(--gold)}
+.footer-top{color:var(--gold);font-weight:700;text-decoration:none;font-size:.88rem}
+
+@media (max-width:960px){
+  .news-grid,.partner-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:36px 28px}
+  .cta-actions{flex-direction:row;flex-wrap:wrap}
+  .nav-more-btn{display:none}
+  .nav-links{max-height:78vh;overflow-y:auto}
+  .nav-sub{position:static;opacity:1;pointer-events:auto;transform:none;box-shadow:none;border:0;background:none;padding:0;min-width:0}
+  .nav-sub a{padding:12px 16px;font-size:.95rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .news-grid,.partner-grid{grid-template-columns:1fr}
+  section.band{padding-bottom:70px}
+}
+
+@media (max-width:960px){.nav-links{background:#fff!important;backdrop-filter:none!important;box-shadow:0 24px 50px -20px rgba(30,64,175,.45)}.nav-sub li{border-top:1px solid rgba(37,99,235,.06)}}
 </style>
 </head>
 <body><div aria-hidden="true" class="aurora"><i></i><i></i><i></i></div><div aria-hidden="true" class="gridlines"></div><div aria-hidden="true" class="grain"></div><div aria-hidden="true" id="cursorGlow"></div><div aria-hidden="true" id="progress"></div>
@@ -401,23 +488,41 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 <nav aria-label="Main navigation" id="navbar" role="navigation">
 <div class="nav-inner">
 <a class="nav-logo" href="#hero">Dr. Kamrul Hasan</a>
-<ul class="nav-links" id="navLinks">
-<li><a href="#about">About</a></li>
-<li><a href="#career">Career</a></li>
-<li><a href="#service">Service</a></li>
-<li><a href="#gallery">Gallery</a></li>
-<li><a href="#activities">Activities</a></li>
-<li><a href="#research">Research</a></li>
-<li><a href="#awards">Awards</a></li><li><a href="#publications">Publications</a></li>
-<li><a href="#grants">Grants</a></li>
-<li><a href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">Lecture</a></li><li><a class="nav-cta" href="#contact">Contact</a></li>
-</ul>
+<ul class="nav-links" id="navLinks"><li><a href="#about">About</a></li><li><a href="#news">News</a></li><li><a href="#research">Research</a></li><li><a href="#career">Career</a></li><li><a href="#publications">Publications</a></li><li><a href="#grants">Grants</a></li>
+<li class="nav-more"><button aria-expanded="false" aria-haspopup="true" class="nav-more-btn" type="button">More <svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M6 9l6 6 6-6"></path></svg></button>
+<ul class="nav-sub"><li><a href="#service">Editorial &amp; Service</a></li><li><a href="#awards">Awards &amp; Patents</a></li><li><a href="#activities">Ongoing Activities</a></li><li><a href="#collaborations">Collaborators</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#techstack">Expertise</a></li><li><a href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">FL Guest Lecture</a></li></ul></li>
+<li><a class="nav-cta" href="#contact">Contact</a></li></ul>
 <button aria-expanded="false" aria-label="Toggle menu" class="hamburger" id="hamburger">
 <span></span><span></span><span></span>
 </button>
 </div>
 </nav>
 <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+
+<!-- ═══ ABOUT ══════════════════════════════════════════════ -->
+
+<!-- ═══ CAREER TIMELINE ════════════════════════════════════ -->
+
+<!-- ═══ GALLERY ═══════════════════════════════════════════ -->
+
+<!-- Lightbox -->
+
+<!-- ═══ ONGOING ACTIVITIES ════════════════════════════════ -->
+
+<!-- ═══ RESEARCH AREAS ════════════════════════════════════ -->
+
+
+<!-- ═══ AWARDS ════════════════════════════════════════════ -->
+
+<!-- ═══ PUBLICATIONS ══════════════════════════════════════ -->
+
+<!-- ═══ GRANTS ════════════════════════════════════════════ -->
+
+<!-- ═══ TECH STACK ════════════════════════════════════════ -->
+
+<!-- ═══ CONTACT ════════════════════════════════════════════ -->
+
+<!-- Footer -->
 <section id="hero"><canvas aria-hidden="true" id="heroNet"></canvas>
 <div class="page-wrap">
 <div class="hero-grid">
@@ -503,9 +608,14 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 <div aria-label="Recognition" class="marquee reveal"><div class="marquee-track"><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span></div></div>
 </div>
-</section>
-<!-- ═══ ABOUT ══════════════════════════════════════════════ -->
-<section id="about">
+</section><section class="band" id="news">
+<div class="section-wrap">
+<span class="section-label reveal">What's New</span>
+<h2 class="section-heading reveal">Latest <em>News</em></h2>
+<p class="section-sub reveal">Recent appointments, grants, editorial roles and talks.</p>
+<div class="news-grid"><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Lecture</span></div><p>International Guest Lecture: Fundamentals &amp; Architectures of Federated Learning, with open slides and four hands-on Flower labs.</p><a class="news-link" href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">Open the lecture page →</a></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Editorial</span></div><p>Joined the <em>Journal of Engineering Research</em> (Q1, SCIE) as Associate Editor, Computer Engineering section.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">Aug 2026</span><span class="news-tag">Appointment</span></div><p>Appointed Adjunct Associate Professor, Department of Computer Application, Integral University, Lucknow, India.</p></article><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Grant</span></div><p>Awarded the FTSM Computer Challenge Grant 2026 (PI) to develop a national cybersecurity labelling scheme for digital products.</p></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Editorial</span></div><p>Series Editor of the Routledge / CRC Press book series <em>Next-Generation Computing, Intelligence and Smart Technologies</em>.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Recognition</span></div><p>Ranked #7 in Malaysia among Best Computer Science Scientists 2026 (Research.com) and named a Top Cited Scholar 2026 (SciLit).</p></article></div>
+</div>
+</section><section id="about">
 <div class="section-wrap">
 <span class="section-label reveal">About</span>
 <h2 class="section-heading reveal">Research <em>Overview</em></h2>
@@ -563,9 +673,51 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<!-- ═══ CAREER TIMELINE ════════════════════════════════════ -->
-<section id="career">
+</section><section class="band" id="research">
+<div class="section-wrap">
+<span class="section-label reveal">Expertise</span>
+<h2 class="section-heading reveal">Research <em>Areas</em></h2>
+<p class="section-sub reveal">Advancing security and intelligence across critical infrastructure, wireless networks, and AI systems.</p>
+<div class="research-grid">
+<div class="research-card reveal spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"></path><path d="M13 7l-3 5h4l-3 5"></path></svg></span><span class="research-index">No. 01</span></div>
+<h3>Cybersecurity &amp; Smart Grid</h3>
+<p>Comprehensive cyber-physical security frameworks protecting smart grid infrastructure from advanced persistent threats and zero-day exploits.</p>
+<div class="research-tags"><span class="tag">Smart Grid</span><span class="tag">ICS Security</span><span class="tag">SCADA</span></div>
+</div>
+<div class="research-card reveal reveal-delay-1 spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><circle cx="4" cy="5" r="2"></circle><circle cx="20" cy="5" r="2"></circle><circle cx="4" cy="19" r="2"></circle><circle cx="20" cy="19" r="2"></circle><path d="M6 6l4 4M18 6l-4 4M6 18l4-4M18 18l-4-4"></path></svg></span><span class="research-index">No. 02</span></div>
+<h3>AI &amp; Federated Learning</h3>
+<p>Privacy-preserving distributed machine learning for IoT and industrial networks, combining federated learning with blockchain cryptography.</p>
+<div class="research-tags"><span class="tag">Federated Learning</span><span class="tag">Deep Learning</span><span class="tag">LLM</span></div>
+</div>
+<div class="research-card reveal reveal-delay-2 spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 20v-8"></path><circle cx="12" cy="10" r="2"></circle><path d="M8.5 6.5a5 5 0 0 0 0 7M15.5 6.5a5 5 0 0 1 0 7M5.5 3.5a9 9 0 0 0 0 13M18.5 3.5a9 9 0 0 1 0 13"></path></svg></span><span class="research-index">No. 03</span></div>
+<h3>5G/6G Network Security</h3>
+<p>Resource allocation, interference mitigation, and handover optimization with security-first architecture for next-generation mobile networks.</p>
+<div class="research-tags"><span class="tag">5G/6G</span><span class="tag">LTE-A</span><span class="tag">RIS</span></div>
+</div>
+<div class="research-card reveal spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"></path><path d="M3 12h4l2-3 3 6 2-3h7"></path></svg></span><span class="research-index">No. 04</span></div>
+<h3>IoMT &amp; Healthcare Security</h3>
+<p>Secure protocols and lightweight authentication for Internet of Medical Things devices, protecting patient privacy in telehealth systems.</p>
+<div class="research-tags"><span class="tag">IoMT</span><span class="tag">Healthcare</span><span class="tag">Privacy</span></div>
+</div>
+<div class="research-card reveal reveal-delay-1 spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="7" rx="1.5" width="7" x="3" y="3"></rect><rect height="7" rx="1.5" width="7" x="14" y="14"></rect><rect height="7" rx="1.5" width="7" x="14" y="3"></rect><path d="M10 6.5h4M17.5 10v4M6.5 10v7.5H14"></path></svg></span><span class="research-index">No. 05</span></div>
+<h3>Blockchain &amp; Cryptography</h3>
+<p>AES cryptographic blockchain systems and quantum-resistant post-quantum protocols for securing industrial data and supply chain integrity.</p>
+<div class="research-tags"><span class="tag">Blockchain</span><span class="tag">Post-Quantum</span><span class="tag">AES</span></div>
+</div>
+<div class="research-card reveal reveal-delay-2 spot">
+<div class="research-head"><span class="research-icon"><svg fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="12" rx="2" width="12" x="6" y="6"></rect><rect height="5" rx="1" width="5" x="9.5" y="9.5"></rect><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg></span><span class="research-index">No. 06</span></div>
+<h3>IoT &amp; Industrial Networks</h3>
+<p>End-to-end IoT security frameworks for smart manufacturing, warehouse management, and Industry 4.0 ecosystem integration.</p>
+<div class="research-tags"><span class="tag">IoT</span><span class="tag">Industry 4.0</span><span class="tag">AIoT</span></div>
+</div>
+</div>
+</div>
+</section><section id="career">
 <div class="section-wrap">
 <span class="section-label reveal">Experience</span>
 <h2 class="section-heading reveal">Career <em>Timeline</em></h2>
@@ -630,166 +782,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<!-- ═══ GALLERY ═══════════════════════════════════════════ -->
-<section id="gallery">
-<div class="section-wrap">
-<span class="section-label reveal">Lab Life</span>
-<h2 class="section-heading reveal">Photo <em>Album</em></h2>
-<p class="section-sub reveal">Snapshots from the lab, conferences, field visits, and research milestones.</p>
-<div class="lab-banner reveal">
-<div>
-<div class="lab-banner-label">Network &amp; Communication Technology Lab</div>
-<div class="lab-banner-title">Center for <span>Cyber Security</span><br/>Universiti Kebangsaan Malaysia</div>
-<div class="lab-banner-sub">Advancing cybersecurity frontiers through interdisciplinary research, world-class collaboration, and cutting-edge infrastructure.</div>
-</div>
-<div class="lab-banner-stats">
-<div class="lab-banner-stat">
-<span class="lab-banner-stat-num">186</span>
-<div class="lab-banner-stat-label">Q1 &amp; Q2 Publications</div>
-</div>
-<div class="lab-banner-stat">
-<span class="lab-banner-stat-num">MYR 1M+</span>
-<div class="lab-banner-stat-label">Research Funding</div>
-</div>
-<div class="lab-banner-stat">
-<span class="lab-banner-stat-num">20+</span>
-<div class="lab-banner-stat-label">PhD Students</div>
-</div>
-</div>
-</div>
-<div class="gallery-grid">
-<div class="gallery-item tall reveal" data-caption="Network &amp; Communication Technology Lab, UKM">
-<img alt="Network and Communication Technology Lab" loading="lazy" src="https://picsum.photos/seed/ukm-lab-network/600/900"/>
-<div class="gallery-overlay"><div class="gallery-caption">Network &amp; Communication Technology Lab, UKM</div></div>
-</div>
-<div class="gallery-item wide reveal reveal-delay-1" data-caption="IEEE Conference Keynote Presentation">
-<img alt="IEEE Conference Keynote" loading="lazy" src="https://picsum.photos/seed/ieee-conference-keynote/900/600"/>
-<div class="gallery-overlay"><div class="gallery-caption">IEEE Conference Keynote Presentation</div></div>
-</div>
-<div class="gallery-item reveal reveal-delay-2" data-caption="International Research Collaboration MOU">
-<img alt="MOU Signing Ceremony" loading="lazy" src="https://picsum.photos/seed/research-mou-signing/600/450"/>
-<div class="gallery-overlay"><div class="gallery-caption">International Research Collaboration MOU</div></div>
-</div>
-<div class="gallery-item reveal" data-caption="PhD Student Graduation Ceremony">
-<img alt="PhD Graduation" loading="lazy" src="https://picsum.photos/seed/phd-graduation-ceremony/600/450"/>
-<div class="gallery-overlay"><div class="gallery-caption">PhD Student Graduation Ceremony</div></div>
-</div>
-<div class="gallery-item reveal reveal-delay-1" data-caption="Best Paper Award — IEEE ICAIC 2022">
-<img alt="Best Paper Award" loading="lazy" src="https://picsum.photos/seed/best-paper-award-ieee/600/450"/>
-<div class="gallery-overlay"><div class="gallery-caption">Best Paper Award — IEEE ICAIC 2022</div></div>
-</div>
-<div class="gallery-item reveal reveal-delay-2" data-caption="USRP N200 &amp; Smart Grid Testbed">
-<img alt="Smart Grid Testbed" loading="lazy" src="https://picsum.photos/seed/smart-grid-testbed-lab/600/450"/>
-<div class="gallery-overlay"><div class="gallery-caption">USRP N200 &amp; Smart Grid Testbed</div></div>
-</div>
-</div>
-</div>
-</section>
-<!-- Lightbox -->
-<div aria-label="Image viewer" aria-modal="true" id="lightbox" role="dialog">
-<button aria-label="Close" class="lightbox-close" id="lbClose">×</button>
-<button aria-label="Previous" class="lightbox-nav lb-prev" id="lbPrev">‹</button>
-<img alt="" id="lbImg" src=""/>
-<button aria-label="Next" class="lightbox-nav lb-next" id="lbNext">›</button>
-<div class="lightbox-caption" id="lbCaption"></div>
-</div>
-<!-- ═══ ONGOING ACTIVITIES ════════════════════════════════ -->
-<section id="activities">
-<div class="section-wrap">
-<span class="section-label reveal">What's Happening</span>
-<h2 class="section-heading reveal">Ongoing <em>Activities</em></h2>
-<p class="section-sub reveal">Active research projects, grant proposals, and current lab pursuits.</p>
-<div class="activities-grid">
-<div class="activity-card reveal spot">
-<div class="activity-header">
-<div class="activity-title">GRIDTRUST — Federated AI for Smart Energy</div>
-<span class="activity-status active">Active</span>
-</div>
-<div class="activity-desc">Developing federated learning + cyber range testing framework for explainable, secure smart energy infrastructure. British Council UK grant under evaluation.</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Progress</span><span>65%</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="65"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">Federated Learning</span><span class="tag">Smart Grid</span><span class="tag">UK Collab</span>
-</div>
-</div>
-<div class="activity-card reveal reveal-delay-1 spot">
-<div class="activity-header">
-<div class="activity-title">TUBITAK-MIGHT — AI Breast Cancer Detection</div>
-<span class="activity-status active">Active</span>
-</div>
-<div class="activity-desc">Turkey–Malaysia bilateral grant powering AI-driven mitosis detection in breast cancer histopathology slides using deep learning. MYR 425K project (2024–2026).</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Progress</span><span>50%</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="50"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">AI Healthcare</span><span class="tag">Deep Learning</span><span class="tag">Turkey</span>
-</div>
-</div>
-<div class="activity-card reveal reveal-delay-2 spot">
-<div class="activity-header">
-<div class="activity-title">Generative-AI Blockchain IoT for Manufacturing</div>
-<span class="activity-status submitted">Submitted</span>
-</div>
-<div class="activity-desc">Proposed MYR 1.6M MOSTI Strategic Grant for Gen-AI and cryptographic blockchain-based federated learning IoT system for smart manufacturing environments.</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Review Stage</span><span>30%</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="30"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">Gen-AI</span><span class="tag">Blockchain</span><span class="tag">Manufacturing</span>
-</div>
-</div>
-<div class="activity-card reveal spot">
-<div class="activity-header">
-<div class="activity-title">6G RIS-Assisted Smart Meter Communication</div>
-<span class="activity-status active">Active</span>
-</div>
-<div class="activity-desc">Real-time monitoring of 6G mobile network communication protocols using reconfigurable intelligent surfaces (RIS) and IoT for advanced metering infrastructure.</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Progress</span><span>75%</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="75"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">6G</span><span class="tag">RIS</span><span class="tag">IoT</span>
-</div>
-</div>
-<div class="activity-card reveal reveal-delay-1 spot">
-<div class="activity-header">
-<div class="activity-title">LLM Security &amp; Post-Quantum Auth Protocols</div>
-<span class="activity-status active">Active</span>
-</div>
-<div class="activity-desc">Investigating AI-enabled adversarial-attack-resistant post-quantum authentication protocols for consumer electronics — published IEEE Trans. Consumer Electronics 2026.</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Progress</span><span>90%</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="90"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">Post-Quantum</span><span class="tag">LLM</span><span class="tag">Security</span>
-</div>
-</div>
-<div class="activity-card reveal reveal-delay-2 spot">
-<div class="activity-header">
-<div class="activity-title">PhD Student Supervision — 2025 Cohort</div>
-<span class="activity-status review">Ongoing</span>
-</div>
-<div class="activity-desc">Actively supervising multiple PhD and MSc candidates in cybersecurity, AI/ML for networks, IoT security, and smart grid topics. Open to new co-supervision proposals.</div>
-<div class="activity-progress-wrap">
-<div class="activity-progress-labels"><span>Capacity</span><span>Active</span></div>
-<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="60"></div></div>
-</div>
-<div class="activity-tags">
-<span class="tag">PhD</span><span class="tag">MSc</span><span class="tag">Supervision</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- ═══ RESEARCH AREAS ════════════════════════════════════ -->
-<section id="service">
+</section><section class="band" id="service">
 <div class="section-wrap">
 <span class="section-label reveal">Leadership</span>
 <h2 class="section-heading reveal">Editorial &amp; Professional <em>Service</em></h2>
@@ -853,54 +846,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<section id="research">
-<div class="section-wrap">
-<span class="section-label reveal">Expertise</span>
-<h2 class="section-heading reveal">Research <em>Areas</em></h2>
-<p class="section-sub reveal">Advancing security and intelligence across critical infrastructure, wireless networks, and AI systems.</p>
-<div class="research-grid">
-<div class="research-card reveal spot">
-<span class="research-index">No. 01</span>
-<h3>Cybersecurity &amp; Smart Grid</h3>
-<p>Comprehensive cyber-physical security frameworks protecting smart grid infrastructure from advanced persistent threats and zero-day exploits.</p>
-<div class="research-tags"><span class="tag">Smart Grid</span><span class="tag">ICS Security</span><span class="tag">SCADA</span></div>
-</div>
-<div class="research-card reveal reveal-delay-1 spot">
-<span class="research-index">No. 02</span>
-<h3>AI &amp; Federated Learning</h3>
-<p>Privacy-preserving distributed machine learning for IoT and industrial networks, combining federated learning with blockchain cryptography.</p>
-<div class="research-tags"><span class="tag">Federated Learning</span><span class="tag">Deep Learning</span><span class="tag">LLM</span></div>
-</div>
-<div class="research-card reveal reveal-delay-2 spot">
-<span class="research-index">No. 03</span>
-<h3>5G/6G Network Security</h3>
-<p>Resource allocation, interference mitigation, and handover optimization with security-first architecture for next-generation mobile networks.</p>
-<div class="research-tags"><span class="tag">5G/6G</span><span class="tag">LTE-A</span><span class="tag">RIS</span></div>
-</div>
-<div class="research-card reveal spot">
-<span class="research-index">No. 04</span>
-<h3>IoMT &amp; Healthcare Security</h3>
-<p>Secure protocols and lightweight authentication for Internet of Medical Things devices, protecting patient privacy in telehealth systems.</p>
-<div class="research-tags"><span class="tag">IoMT</span><span class="tag">Healthcare</span><span class="tag">Privacy</span></div>
-</div>
-<div class="research-card reveal reveal-delay-1 spot">
-<span class="research-index">No. 05</span>
-<h3>Blockchain &amp; Cryptography</h3>
-<p>AES cryptographic blockchain systems and quantum-resistant post-quantum protocols for securing industrial data and supply chain integrity.</p>
-<div class="research-tags"><span class="tag">Blockchain</span><span class="tag">Post-Quantum</span><span class="tag">AES</span></div>
-</div>
-<div class="research-card reveal reveal-delay-2 spot">
-<span class="research-index">No. 06</span>
-<h3>IoT &amp; Industrial Networks</h3>
-<p>End-to-end IoT security frameworks for smart manufacturing, warehouse management, and Industry 4.0 ecosystem integration.</p>
-<div class="research-tags"><span class="tag">IoT</span><span class="tag">Industry 4.0</span><span class="tag">AIoT</span></div>
-</div>
-</div>
-</div>
-</section>
-<!-- ═══ AWARDS ════════════════════════════════════════════ -->
-<section id="awards">
+</section><section id="awards">
 <div class="section-wrap">
 <span class="section-label reveal">Recognition</span>
 <h2 class="section-heading reveal">Awards, Patents &amp; <em>Honours</em></h2>
@@ -987,9 +933,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<!-- ═══ PUBLICATIONS ══════════════════════════════════════ -->
-<section id="publications">
+</section><section class="band" id="publications">
 <div class="section-wrap">
 <span class="section-label reveal">Impact</span>
 <h2 class="section-heading reveal">Selected <em>Publications</em></h2>
@@ -1105,9 +1049,7 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
       View All 186 Publications on UKM Profile
     </button>
 </div>
-</section>
-<!-- ═══ GRANTS ════════════════════════════════════════════ -->
-<section id="grants">
+</section><section id="grants">
 <div class="section-wrap">
 <span class="section-label reveal">Funding</span>
 <h2 class="section-heading reveal">Research <em>Grants</em></h2>
@@ -1182,9 +1124,159 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<!-- ═══ TECH STACK ════════════════════════════════════════ -->
-<section id="techstack">
+</section><section class="band" id="activities">
+<div class="section-wrap">
+<span class="section-label reveal">What's Happening</span>
+<h2 class="section-heading reveal">Ongoing <em>Activities</em></h2>
+<p class="section-sub reveal">Active research projects, grant proposals, and current lab pursuits.</p>
+<div class="activities-grid">
+<div class="activity-card reveal spot">
+<div class="activity-header">
+<div class="activity-title">GRIDTRUST — Federated AI for Smart Energy</div>
+<span class="activity-status active">Active</span>
+</div>
+<div class="activity-desc">Developing federated learning + cyber range testing framework for explainable, secure smart energy infrastructure. British Council UK grant under evaluation.</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Progress</span><span>65%</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="65"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">Federated Learning</span><span class="tag">Smart Grid</span><span class="tag">UK Collab</span>
+</div>
+</div>
+<div class="activity-card reveal reveal-delay-1 spot">
+<div class="activity-header">
+<div class="activity-title">TUBITAK-MIGHT — AI Breast Cancer Detection</div>
+<span class="activity-status active">Active</span>
+</div>
+<div class="activity-desc">Turkey–Malaysia bilateral grant powering AI-driven mitosis detection in breast cancer histopathology slides using deep learning. MYR 425K project (2024–2026).</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Progress</span><span>50%</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="50"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">AI Healthcare</span><span class="tag">Deep Learning</span><span class="tag">Turkey</span>
+</div>
+</div>
+<div class="activity-card reveal reveal-delay-2 spot">
+<div class="activity-header">
+<div class="activity-title">Generative-AI Blockchain IoT for Manufacturing</div>
+<span class="activity-status submitted">Submitted</span>
+</div>
+<div class="activity-desc">Proposed MYR 1.6M MOSTI Strategic Grant for Gen-AI and cryptographic blockchain-based federated learning IoT system for smart manufacturing environments.</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Review Stage</span><span>30%</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="30"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">Gen-AI</span><span class="tag">Blockchain</span><span class="tag">Manufacturing</span>
+</div>
+</div>
+<div class="activity-card reveal spot">
+<div class="activity-header">
+<div class="activity-title">6G RIS-Assisted Smart Meter Communication</div>
+<span class="activity-status active">Active</span>
+</div>
+<div class="activity-desc">Real-time monitoring of 6G mobile network communication protocols using reconfigurable intelligent surfaces (RIS) and IoT for advanced metering infrastructure.</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Progress</span><span>75%</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="75"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">6G</span><span class="tag">RIS</span><span class="tag">IoT</span>
+</div>
+</div>
+<div class="activity-card reveal reveal-delay-1 spot">
+<div class="activity-header">
+<div class="activity-title">LLM Security &amp; Post-Quantum Auth Protocols</div>
+<span class="activity-status active">Active</span>
+</div>
+<div class="activity-desc">Investigating AI-enabled adversarial-attack-resistant post-quantum authentication protocols for consumer electronics — published IEEE Trans. Consumer Electronics 2026.</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Progress</span><span>90%</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="90"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">Post-Quantum</span><span class="tag">LLM</span><span class="tag">Security</span>
+</div>
+</div>
+<div class="activity-card reveal reveal-delay-2 spot">
+<div class="activity-header">
+<div class="activity-title">PhD Student Supervision — 2025 Cohort</div>
+<span class="activity-status review">Ongoing</span>
+</div>
+<div class="activity-desc">Actively supervising multiple PhD and MSc candidates in cybersecurity, AI/ML for networks, IoT security, and smart grid topics. Open to new co-supervision proposals.</div>
+<div class="activity-progress-wrap">
+<div class="activity-progress-labels"><span>Capacity</span><span>Active</span></div>
+<div class="activity-progress-bar"><div class="activity-progress-fill" data-width="60"></div></div>
+</div>
+<div class="activity-tags">
+<span class="tag">PhD</span><span class="tag">MSc</span><span class="tag">Supervision</span>
+</div>
+</div>
+</div>
+</div>
+</section><section id="collaborations">
+<div class="section-wrap">
+<span class="section-label reveal">Partnerships</span>
+<h2 class="section-heading reveal">Industry &amp; Academic <em>Collaborators</em></h2>
+<p class="section-sub reveal">Research and teaching partnerships across energy, telecommunications, aerospace and higher education.</p>
+<div class="partner-grid reveal"><div class="partner spot"><span class="partner-mono">SE</span><div><div class="partner-name">Sarawak Energy Berhad</div><div class="partner-kind">Industry</div></div></div><div class="partner spot"><span class="partner-mono">TN</span><div><div class="partner-name">Tenaga Nasional Berhad (TNB)</div><div class="partner-kind">Industry</div></div></div><div class="partner spot"><span class="partner-mono">TR</span><div><div class="partner-name">TM R&amp;D</div><div class="partner-kind">Industry</div></div></div><div class="partner spot"><span class="partner-mono">BA</span><div><div class="partner-name">Boeing Australia</div><div class="partner-kind">Industry</div></div></div><div class="partner spot"><span class="partner-mono">WS</span><div><div class="partner-name">Western Sydney University</div><div class="partner-kind">Academia</div></div></div><div class="partner spot"><span class="partner-mono">UI</span><div><div class="partner-name">University of Indonesia</div><div class="partner-kind">Academia</div></div></div><div class="partner spot"><span class="partner-mono">UP</span><div><div class="partner-name">Universitas Padjadjaran</div><div class="partner-kind">Academia</div></div></div><div class="partner spot"><span class="partner-mono">UT</span><div><div class="partner-name">Universitas Teknologi Bandung</div><div class="partner-kind">Academia</div></div></div><div class="partner spot"><span class="partner-mono">IU</span><div><div class="partner-name">Integral University, India</div><div class="partner-kind">Academia</div></div></div></div>
+</div>
+</section><section class="band" id="gallery">
+<div class="section-wrap">
+<span class="section-label reveal">Lab Life</span>
+<h2 class="section-heading reveal">Photo <em>Album</em></h2>
+<p class="section-sub reveal">Snapshots from the lab, conferences, field visits, and research milestones.</p>
+<div class="lab-banner reveal">
+<div>
+<div class="lab-banner-label">Network &amp; Communication Technology Lab</div>
+<div class="lab-banner-title">Center for <span>Cyber Security</span><br/>Universiti Kebangsaan Malaysia</div>
+<div class="lab-banner-sub">Advancing cybersecurity frontiers through interdisciplinary research, world-class collaboration, and cutting-edge infrastructure.</div>
+</div>
+<div class="lab-banner-stats">
+<div class="lab-banner-stat">
+<span class="lab-banner-stat-num">186</span>
+<div class="lab-banner-stat-label">Q1 &amp; Q2 Publications</div>
+</div>
+<div class="lab-banner-stat">
+<span class="lab-banner-stat-num">MYR 1M+</span>
+<div class="lab-banner-stat-label">Research Funding</div>
+</div>
+<div class="lab-banner-stat">
+<span class="lab-banner-stat-num">20+</span>
+<div class="lab-banner-stat-label">PhD Students</div>
+</div>
+</div>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item tall reveal" data-caption="Network &amp; Communication Technology Lab, UKM">
+<img alt="Network and Communication Technology Lab" loading="lazy" src="https://picsum.photos/seed/ukm-lab-network/600/900"/>
+<div class="gallery-overlay"><div class="gallery-caption">Network &amp; Communication Technology Lab, UKM</div></div>
+</div>
+<div class="gallery-item wide reveal reveal-delay-1" data-caption="IEEE Conference Keynote Presentation">
+<img alt="IEEE Conference Keynote" loading="lazy" src="https://picsum.photos/seed/ieee-conference-keynote/900/600"/>
+<div class="gallery-overlay"><div class="gallery-caption">IEEE Conference Keynote Presentation</div></div>
+</div>
+<div class="gallery-item reveal reveal-delay-2" data-caption="International Research Collaboration MOU">
+<img alt="MOU Signing Ceremony" loading="lazy" src="https://picsum.photos/seed/research-mou-signing/600/450"/>
+<div class="gallery-overlay"><div class="gallery-caption">International Research Collaboration MOU</div></div>
+</div>
+<div class="gallery-item reveal" data-caption="PhD Student Graduation Ceremony">
+<img alt="PhD Graduation" loading="lazy" src="https://picsum.photos/seed/phd-graduation-ceremony/600/450"/>
+<div class="gallery-overlay"><div class="gallery-caption">PhD Student Graduation Ceremony</div></div>
+</div>
+<div class="gallery-item reveal reveal-delay-1" data-caption="Best Paper Award — IEEE ICAIC 2022">
+<img alt="Best Paper Award" loading="lazy" src="https://picsum.photos/seed/best-paper-award-ieee/600/450"/>
+<div class="gallery-overlay"><div class="gallery-caption">Best Paper Award — IEEE ICAIC 2022</div></div>
+</div>
+<div class="gallery-item reveal reveal-delay-2" data-caption="USRP N200 &amp; Smart Grid Testbed">
+<img alt="Smart Grid Testbed" loading="lazy" src="https://picsum.photos/seed/smart-grid-testbed-lab/600/450"/>
+<div class="gallery-overlay"><div class="gallery-caption">USRP N200 &amp; Smart Grid Testbed</div></div>
+</div>
+</div>
+</div>
+</section><section id="techstack">
 <div class="section-wrap">
 <span class="section-label reveal">Tools &amp; Technologies</span>
 <h2 class="section-heading reveal">Technical <em>Expertise</em></h2>
@@ -1221,9 +1313,21 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </div>
 </div>
 </div>
-</section>
-<!-- ═══ CONTACT ════════════════════════════════════════════ -->
-<section id="contact">
+</section><section class="cta-wrap" id="join">
+<div class="section-wrap">
+<div class="cta reveal">
+<div class="cta-text">
+<span class="cta-kicker">Network &amp; Communication Technology Lab · UKM</span>
+<h2>Prospective PhD students, postdocs and research partners</h2>
+<p>I welcome motivated students and collaborators in federated learning, smart-grid security, privacy-preserving AI and 5G/6G networks, as well as invitations for keynotes and guest lectures.</p>
+</div>
+<div class="cta-actions">
+<a class="btn-primary" href="#contact">Get in touch</a>
+<a class="btn-glass" href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">See a guest lecture</a>
+</div>
+</div>
+</div>
+</section><section class="band" id="contact">
 <div class="section-wrap">
 <span class="section-label reveal">Connect</span>
 <h2 class="section-heading reveal">Get In <em>Touch</em></h2>
@@ -1280,20 +1384,18 @@ footer{margin-top:90px;border-top:1px solid var(--line);background:rgba(255,255,
 </form>
 </div>
 </div>
-</section>
-<!-- Footer -->
-<footer>
-<div class="footer-inner">
-<p class="footer-copy">© 2026 <span>Dr. Mohammad Kamrul Hasan</span> · Universiti Kebangsaan Malaysia</p>
-<ul class="footer-links">
-<li><a href="#hero">Top</a></li>
-<li><a href="#research">Research</a></li>
-<li><a href="#publications">Publications</a></li>
-<li><a href="#grants">Grants</a></li>
-<li><a href="mailto:mkhasan@ukm.edu.my">Email</a></li>
-</ul>
+</section><div aria-label="Image viewer" aria-modal="true" id="lightbox" role="dialog">
+<button aria-label="Close" class="lightbox-close" id="lbClose">×</button>
+<button aria-label="Previous" class="lightbox-nav lb-prev" id="lbPrev">‹</button>
+<img alt="" id="lbImg" src=""/>
+<button aria-label="Next" class="lightbox-nav lb-next" id="lbNext">›</button>
+<div class="lightbox-caption" id="lbCaption"></div>
+</div><footer><div class="footer-grid">
+<div class="footer-brand"><div class="footer-name">Ts. Dr. Mohammad Kamrul Hasan</div><p>Associate Professor · Head, Network &amp; Communication Technology Lab<br/>Center for Cyber Security, FTSM, Universiti Kebangsaan Malaysia</p><a class="footer-mail" href="mailto:mkhasan@ukm.edu.my">mkhasan@ukm.edu.my</a></div>
+<div><div class="footer-h">Explore</div><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#grants">Grants</a></li><li><a href="#news">News</a></li><li><a href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">FL Guest Lecture</a></li></ul></div>
+<div><div class="footer-h">Profiles</div><ul><li><a href="https://scholar.google.com/citations?user=IAybniwAAAAJ" rel="noopener" target="_blank">Google Scholar</a></li><li><a href="https://ukmsarjana.ukm.my/main/lihat_profil/SzAyMzIwOA==" rel="noopener" target="_blank">UKM Profile</a></li><li><a href="https://github.com/kamrul-ukm" rel="noopener" target="_blank">GitHub</a></li></ul></div>
 </div>
-</footer>
+<div class="footer-inner"><p class="footer-copy">© 2026 <span>Dr. Mohammad Kamrul Hasan</span> · Universiti Kebangsaan Malaysia</p><a class="footer-top" href="#hero">Back to top ↑</a></div></footer>
 <script>
 /* ── Scroll: back-to-top + nav scroll class ── */
 window.addEventListener('scroll', () => {
@@ -1556,6 +1658,17 @@ function handleSubmit(e) {
 })();
 
 </script>
-<script data-goatcounter="https://kamrul-ukm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
+<script async="" data-goatcounter="https://kamrul-ukm.goatcounter.com/count" src="//gc.zgo.at/count.js"></script>
+<script>
+/* "More" menu: click/tap toggle, close on outside click or Esc */
+(function(){const li=document.querySelector('.nav-more'),b=li&&li.querySelector('.nav-more-btn');if(!b)return;
+b.addEventListener('click',e=>{e.stopPropagation();const o=li.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+document.addEventListener('click',()=>{li.classList.remove('open');b.setAttribute('aria-expanded',false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){li.classList.remove('open');b.setAttribute('aria-expanded',false);}});
+li.querySelectorAll('.nav-sub a').forEach(a=>a.addEventListener('click',()=>li.classList.remove('open')));
+/* new cards get the spotlight effect */
+document.querySelectorAll('.news-card,.partner').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px');}));
+document.querySelectorAll('#news .reveal,#collaborations .reveal,#join .reveal').forEach(el=>{if(typeof io!=='undefined')io.observe(el);else el.classList.add('visible');});
+})();
+</script></body>
 </html>
