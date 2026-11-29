@@ -477,6 +477,25 @@ footer{margin-top:60px}
 }
 
 @media (max-width:960px){.nav-links{background:#fff!important;backdrop-filter:none!important;box-shadow:0 24px 50px -20px rgba(30,64,175,.45)}.nav-sub li{border-top:1px solid rgba(37,99,235,.06)}}
+
+/* ScholarGPS ranking band */
+.gps{display:block;margin-top:18px;padding:22px 24px;border-radius:22px;text-decoration:none;color:var(--ink);background:linear-gradient(120deg,#fff8e6,#ffffff 40%,#eef5ff);border:1px solid rgba(217,164,52,.35);box-shadow:0 20px 45px -24px rgba(180,120,20,.35),inset 0 1px 0 #fff;transition:transform .35s,box-shadow .35s}
+.gps:hover{transform:translateY(-3px);box-shadow:0 26px 55px -24px rgba(180,120,20,.45)}
+.gps-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.gps-star{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;color:#fff;background:linear-gradient(135deg,#f6c453,#d99a1e);box-shadow:0 10px 20px -8px rgba(217,154,30,.7)}
+.gps-title{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.gps-sub{font-size:.84rem;color:var(--muted)}
+.gps-go{margin-left:auto;font-weight:700;font-size:.86rem;color:var(--gold);white-space:nowrap}
+.gps-tiles{display:grid;grid-template-columns:1.2fr repeat(4,1fr);gap:10px}
+.gps-tile{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.85);border:1px solid var(--line);display:flex;flex-direction:column}
+.gps-tile b{font-family:var(--serif);font-size:1.7rem;font-weight:600;line-height:1.1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gps-tile span{font-weight:700;font-size:.9rem}
+.gps-tile small{font-size:.72rem;color:var(--dim);font-weight:600}
+.gps-tile.gps-hero{background:linear-gradient(135deg,#f6c453,#d99a1e);border-color:transparent;color:#fff}
+.gps-tile.gps-hero b{background:none;-webkit-text-fill-color:#fff;color:#fff;font-size:2rem}
+.gps-tile.gps-hero small{color:rgba(255,255,255,.85)}
+@media (max-width:960px){.gps-tiles{grid-template-columns:repeat(3,1fr)}.gps-hero{grid-column:span 3}}
+@media (max-width:640px){.gps-head{flex-wrap:wrap}.gps-go{margin-left:0}.gps-tiles{grid-template-columns:1fr 1fr}.gps-hero{grid-column:span 2}}
 </style>
 </head>
 <body><div aria-hidden="true" class="aurora"><i></i><i></i><i></i></div><div aria-hidden="true" class="gridlines"></div><div aria-hidden="true" class="grain"></div><div aria-hidden="true" id="cursorGlow"></div><div aria-hidden="true" id="progress"></div>
@@ -498,30 +517,17 @@ footer{margin-top:60px}
 </div>
 </nav>
 <!-- ═══ HERO ═══════════════════════════════════════════════ -->
-
 <!-- ═══ ABOUT ══════════════════════════════════════════════ -->
-
 <!-- ═══ CAREER TIMELINE ════════════════════════════════════ -->
-
 <!-- ═══ GALLERY ═══════════════════════════════════════════ -->
-
 <!-- Lightbox -->
-
 <!-- ═══ ONGOING ACTIVITIES ════════════════════════════════ -->
-
 <!-- ═══ RESEARCH AREAS ════════════════════════════════════ -->
-
-
 <!-- ═══ AWARDS ════════════════════════════════════════════ -->
-
 <!-- ═══ PUBLICATIONS ══════════════════════════════════════ -->
-
 <!-- ═══ GRANTS ════════════════════════════════════════════ -->
-
 <!-- ═══ TECH STACK ════════════════════════════════════════ -->
-
 <!-- ═══ CONTACT ════════════════════════════════════════════ -->
-
 <!-- Footer -->
 <section id="hero"><canvas aria-hidden="true" id="heroNet"></canvas>
 <div class="page-wrap">
@@ -539,7 +545,7 @@ footer{margin-top:60px}
 <a class="hero-quick-link" href="#" rel="noopener" target="_blank">
 <svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"></path></svg>
             Google Scholar
-          </a>
+          </a><a class="hero-quick-link" href="https://scholargps.com/scholars/61596604818478/mohammad-kamrul-hasan" rel="noopener" target="_blank"><svg fill="none" stroke-width="2" viewbox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.7 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"></path></svg>ScholarGPS</a>
 <a class="hero-quick-link" href="https://scholar.google.com/citations?user=IAybniwAAAAJ" rel="noopener" target="_blank">
 <svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"></path></svg>
             Scopus
@@ -605,15 +611,18 @@ footer{margin-top:60px}
 <div class="metric"><b class="counter" data-target="197">0</b><span>i10-index</span></div>
 <div class="metric"><b class="counter" data-suffix="+" data-target="344">0</b><span>Publications</span></div>
 <div class="metric"><b>3.59</b><span>Scopus FWCI</span></div>
-</div>
-<div aria-label="Recognition" class="marquee reveal"><div class="marquee-track"><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span></div></div>
+</div><a class="gps reveal" href="https://scholargps.com/scholars/61596604818478/mohammad-kamrul-hasan" rel="noopener" target="_blank">
+<div class="gps-head"><span class="gps-star">★</span><div><div class="gps-title">ScholarGPS® Highly Ranked Scholar</div><div class="gps-sub">Prior five years · 356 publications · 16,485 citations · h-index 70</div></div><span class="gps-go">View profile →</span></div>
+<div class="gps-tiles"><div class="gps-tile gps-hero"><b>#1</b><span>at UKM</span><small>Overall · all fields</small></div><div class="gps-tile"><b>#29</b><span>Internet</span><small>Worldwide</small></div><div class="gps-tile"><b>#104</b><span>Social Sciences</span><small>Worldwide</small></div><div class="gps-tile"><b>#167</b><span>Machine Learning</span><small>Worldwide</small></div><div class="gps-tile"><b>#1,039</b><span>Globally</span><small>Overall · all fields</small></div></div>
+</a>
+<div aria-label="Recognition" class="marquee reveal"><div class="marquee-track"><span class="marquee-item">ScholarGPS Highly Ranked Scholar · #1 at UKM · #1,039 globally (prior 5 years)</span><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span><span class="marquee-item">ScholarGPS Highly Ranked Scholar · #1 at UKM · #1,039 globally (prior 5 years)</span><span class="marquee-item">Book Series Editor · Routledge / CRC Press (Taylor &amp; Francis)</span><span class="marquee-item">Visiting Professor · University of Indonesia &amp; Universitas Padjadjaran</span><span class="marquee-item">Distinguished Visiting Professor of Practice · UTB</span><span class="marquee-item">Adjunct Associate Professor · Integral University, India</span><span class="marquee-item">Top 2% Scientist · Stanford/Elsevier 2021–2026</span><span class="marquee-item">World's Top 5% Scientist · SciRank 2025</span><span class="marquee-item">#7 in Malaysia · Best CS Scientists 2026 (Research.com)</span><span class="marquee-item">Top Cited Scholar 2026 · SciLit</span><span class="marquee-item">IEEE Senior Member</span><span class="marquee-item">Associate Editor · Artificial Intelligence Review (Springer)</span><span class="marquee-item">Associate Editor · Journal of Engineering Research</span><span class="marquee-item">Guest Editor · IEEE Transactions on Consumer Electronics</span><span class="marquee-item">Utility Patent · DPMA Germany 2025</span><span class="marquee-item">MBOT Certified Professional Technologist</span></div></div>
 </div>
 </section><section class="band" id="news">
 <div class="section-wrap">
 <span class="section-label reveal">What's New</span>
 <h2 class="section-heading reveal">Latest <em>News</em></h2>
 <p class="section-sub reveal">Recent appointments, grants, editorial roles and talks.</p>
-<div class="news-grid"><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Lecture</span></div><p>International Guest Lecture: Fundamentals &amp; Architectures of Federated Learning, with open slides and four hands-on Flower labs.</p><a class="news-link" href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">Open the lecture page →</a></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Editorial</span></div><p>Joined the <em>Journal of Engineering Research</em> (Q1, SCIE) as Associate Editor, Computer Engineering section.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">Aug 2026</span><span class="news-tag">Appointment</span></div><p>Appointed Adjunct Associate Professor, Department of Computer Application, Integral University, Lucknow, India.</p></article><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Grant</span></div><p>Awarded the FTSM Computer Challenge Grant 2026 (PI) to develop a national cybersecurity labelling scheme for digital products.</p></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Editorial</span></div><p>Series Editor of the Routledge / CRC Press book series <em>Next-Generation Computing, Intelligence and Smart Technologies</em>.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Recognition</span></div><p>Ranked #7 in Malaysia among Best Computer Science Scientists 2026 (Research.com) and named a Top Cited Scholar 2026 (SciLit).</p></article></div>
+<div class="news-grid"><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Lecture</span></div><p>International Guest Lecture: Fundamentals &amp; Architectures of Federated Learning, with open slides and four hands-on Flower labs.</p><a class="news-link" href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">Open the lecture page →</a></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">Nov 2026</span><span class="news-tag">Editorial</span></div><p>Joined the <em>Journal of Engineering Research</em> (Q1, SCIE) as Associate Editor, Computer Engineering section.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Ranking</span></div><p>Named a <strong>ScholarGPS Highly Ranked Scholar</strong> for the prior five years: #1 at UKM, #29 worldwide in Internet, #167 in Machine Learning and #1,039 globally across all fields.</p><a class="news-link" href="https://scholargps.com/scholars/61596604818478/mohammad-kamrul-hasan" rel="noopener" target="_blank">ScholarGPS profile →</a></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">Aug 2026</span><span class="news-tag">Appointment</span></div><p>Appointed Adjunct Associate Professor, Department of Computer Application, Integral University, Lucknow, India.</p></article><article class="news-card spot reveal reveal-delay-0"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Grant</span></div><p>Awarded the FTSM Computer Challenge Grant 2026 (PI) to develop a national cybersecurity labelling scheme for digital products.</p></article><article class="news-card spot reveal reveal-delay-1"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Editorial</span></div><p>Series Editor of the Routledge / CRC Press book series <em>Next-Generation Computing, Intelligence and Smart Technologies</em>.</p></article><article class="news-card spot reveal reveal-delay-2"><div class="news-top"><span class="news-date">2026</span><span class="news-tag">Recognition</span></div><p>Ranked #7 in Malaysia among Best Computer Science Scientists 2026 (Research.com) and named a Top Cited Scholar 2026 (SciLit).</p></article></div>
 </div>
 </section><section id="about">
 <div class="section-wrap">
@@ -874,7 +883,7 @@ footer{margin-top:60px}
 <span class="patent-tag">Data Privacy</span>
 </div>
 </div>
-<div class="awards-grid">
+<div class="awards-grid"><div class="award-card spot reveal"><div><div class="award-year">2026 · Prior 5 Years</div><div class="award-title">ScholarGPS Highly Ranked Scholar</div><div class="award-org">#1 at UKM · #29 Internet · #167 Machine Learning · #1,039 Globally</div></div></div>
 <div class="award-card reveal spot">
 <div>
 <div class="award-year">2021 – 2026</div>
@@ -1393,7 +1402,7 @@ footer{margin-top:60px}
 </div><footer><div class="footer-grid">
 <div class="footer-brand"><div class="footer-name">Ts. Dr. Mohammad Kamrul Hasan</div><p>Associate Professor · Head, Network &amp; Communication Technology Lab<br/>Center for Cyber Security, FTSM, Universiti Kebangsaan Malaysia</p><a class="footer-mail" href="mailto:mkhasan@ukm.edu.my">mkhasan@ukm.edu.my</a></div>
 <div><div class="footer-h">Explore</div><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#grants">Grants</a></li><li><a href="#news">News</a></li><li><a href="https://kamrul-ukm.github.io/International-Guest-Lecture-Federated-Learning/">FL Guest Lecture</a></li></ul></div>
-<div><div class="footer-h">Profiles</div><ul><li><a href="https://scholar.google.com/citations?user=IAybniwAAAAJ" rel="noopener" target="_blank">Google Scholar</a></li><li><a href="https://ukmsarjana.ukm.my/main/lihat_profil/SzAyMzIwOA==" rel="noopener" target="_blank">UKM Profile</a></li><li><a href="https://github.com/kamrul-ukm" rel="noopener" target="_blank">GitHub</a></li></ul></div>
+<div><div class="footer-h">Profiles</div><ul><li><a href="https://scholar.google.com/citations?user=IAybniwAAAAJ" rel="noopener" target="_blank">Google Scholar</a></li><li><a href="https://scholargps.com/scholars/61596604818478/mohammad-kamrul-hasan" rel="noopener" target="_blank">ScholarGPS</a></li><li><a href="https://ukmsarjana.ukm.my/main/lihat_profil/SzAyMzIwOA==" rel="noopener" target="_blank">UKM Profile</a></li><li><a href="https://github.com/kamrul-ukm" rel="noopener" target="_blank">GitHub</a></li></ul></div>
 </div>
 <div class="footer-inner"><p class="footer-copy">© 2026 <span>Dr. Mohammad Kamrul Hasan</span> · Universiti Kebangsaan Malaysia</p><a class="footer-top" href="#hero">Back to top ↑</a></div></footer>
 <script>
